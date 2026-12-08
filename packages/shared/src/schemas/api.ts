@@ -1,4 +1,4 @@
-import { z } from 'zod';
+import { z } from './zod';
 import { REQUEST_LIMITS, TURNSTILE } from '../constants/api';
 
 /**
