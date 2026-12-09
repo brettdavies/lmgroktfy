@@ -13,7 +13,7 @@
         "prettier-plugin-tailwindcss": "0.8.1",
         "typescript": "^5.7.0",
         "wrangler": "^4.169.1",
-        "zod": "4.6.7",
+        "zod": "^4.6.7",
       },
     },
     "apps/web": {
@@ -38,7 +38,7 @@
       "name": "@lmgroktfy/shared",
       "version": "1.0.0",
       "dependencies": {
-        "zod": "4.6.7",
+        "zod": "^4.6.7",
       },
     },
   },
