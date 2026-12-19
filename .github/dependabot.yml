@@ -1,12 +1,12 @@
-# Canonical version: 2026.11.03 (generic)
+# Canonical version: 2026.12.19 (generic)
 #
 # Dependabot configuration.
 #
 # Two ecosystems: bun for the Bun/TypeScript toolchain, github-actions for
 # workflow actions. The `bun` ecosystem regenerates bun.lock inside each update
 # PR; the `npm` ecosystem refuses a project that carries bun.lock. Both scan
-# weekly on Monday mornings with a 7-day cooldown so a just-published version
-# has to survive a week before Dependabot proposes it. Minor + patch updates
+# weekly on Monday mornings with a 3-day cooldown so a just-published version
+# has to survive three days before Dependabot proposes it. Minor + patch updates
 # group into one PR per week per group.
 #
 # The bun updater writes bun.lock with the Bun its image bundles, which can
@@ -47,7 +47,7 @@ updates:
       time: '09:00'
       timezone: America/Chicago
     cooldown:
-      default-days: 7
+      default-days: 3
     # One slot per group below.
     open-pull-requests-limit: 2
     labels:
@@ -102,7 +102,7 @@ updates:
       time: '09:00'
       timezone: America/Chicago
     cooldown:
-      default-days: 7
+      default-days: 3
     open-pull-requests-limit: 3
     labels:
       - dependencies
