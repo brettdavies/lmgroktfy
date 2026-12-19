@@ -110,7 +110,7 @@ Playwright e2e) plus actionlint, shellcheck, and the concurrency check. Keep the
 
 ## Dependencies
 
-Dependabot (`.github/dependabot.yml`) scans the `bun` and `github-actions` ecosystems weekly with a 7-day cooldown and
+Dependabot (`.github/dependabot.yml`) scans the `bun` and `github-actions` ecosystems weekly with a 3-day cooldown and
 targets `dev`. It never proposes major-version bumps; bump majors deliberately, by hand. The `bun` ecosystem regenerates
 `bun.lock` inside each update PR, so the frozen install in `test` passes on the PR as opened.
 
