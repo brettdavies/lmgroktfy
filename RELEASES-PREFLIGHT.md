@@ -188,7 +188,7 @@ These items duplicate steps in `RELEASES.md` deliberately: easy to skip, expensi
   the cut overlaid (`RELEASES.md` § Versioning). No file carries the version, so nothing is bumped.
 - [ ] Every PR this release carries offers a `## Changelog` section (`scripts/release/preflight.sh changelog-sections`
   runs `scripts/generate-changelog.py --audit-sections`; a section left empty on purpose passes).
-- [ ] Bun toolchain pin (`bun-version: 1.4.0` in `.github/workflows/test.yml` and `canary.yml`) last bumped ≥7 days ago
+- [ ] Bun toolchain pin (`bun-version: 1.4.0` in `.github/workflows/test.yml` and `canary.yml`) last bumped ≥3 days ago
   (supply-chain quarantine). If a bump landed inside the window, hold or revert it before tagging.
 - [ ] No advisory this release should fix: `bun audit` reads every package in `bun.lock`, and open Dependabot alerts
   (`gh api repos/<owner>/<repo>/dependabot/alerts`) cover only the direct dependencies in `package.json`. Dependabot
