@@ -33,7 +33,7 @@
     "prettier-plugin-astro": "0.14.1",
     "prettier-plugin-tailwindcss": "0.8.1",
     "typescript": "^5.7.0",
-    "wrangler": "^4.171.1",
+    "wrangler": "^4.176.0",
     "zod": "^4.6.7"
   }
 }
